@@ -1,4 +1,4 @@
-Welcome to the R.O.S.E wiki!
+Welcome to the ROSE wiki!
 
 ## What is ROSE?
 
