@@ -1,5 +1,3 @@
-## Iteration 1 - Starting the Implementation
-
 Iteration 1 begins the development and implementation phase of the ROSE Android application. It is based on the 'ROSE software architecture' drawing included with the project files. The architecture specifies domain objects for a presentation layer (GUI), a business logic layer (classes), and a persistence (DB) layer. The details of the project files are explained below.
 
 Presentation Layer (GUI): Located in the 'res/layout' project folder.
