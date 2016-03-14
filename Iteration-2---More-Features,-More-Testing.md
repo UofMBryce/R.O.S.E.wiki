@@ -6,41 +6,49 @@ The Iteration 2 software architecture diagram for ROSE specifies updated functio
 
 A project package breakdown of the ROSE application is as follows:
 
-In the ‘java’ folder:
-comp3350.rose (top level)
-	comp3350.rose.Business
-		Alphabetical.java
-		MyApplication.java
-		TopRated.java
-	comp3350.rose.Controller
-		DBInterface.java
-		DBSLInterface.java
-	comp3350.rose.Database
-		dbHelper.java
-		dbSLHelper.java
-		RecipeDatabase.java
-		ShoppingListDatabase.java
-	comp3350.rose.model
-		Recipe.java
-		ShoppingList.java
-	comp3350.rose.Presentation
-		Details.java
-		Edit.java
-		init.java
-		SLDetails.java
-		SortRecipes.java
-	comp3350.rose.Stub
-		StubDB.java
-		StubSLDB.java
-comp3350.rose (for testing)
-	ROSEUnitTest.java
+In the ‘java’ folder:  
+comp3350.rose (top level)  
 
-In the ‘res’ folder:
-layout (top level)
-	activity_details.xml
-	activity_edit.xml
-	activity_init.xml
-	activity_shopping_list.xml
-	activity_sort_recipes.xml
-	content_details.xml
+comp3350.rose.Business  
+* Alphabetical.java  
+* MyApplication.java  
+* TopRated.java
+
+comp3350.rose.Controller  
+* DBInterface.java  
+* DBSLInterface.java  
+
+comp3350.rose.Database  
+* dbHelper.java  
+* dbSLHelper.java  
+* RecipeDatabase.java  
+* ShoppingListDatabase.java  
+
+comp3350.rose.model  
+* Recipe.java  
+* ShoppingList.java  
+
+comp3350.rose.Presentation  
+* Details.java  
+* Edit.java  
+* init.java  
+* SLDetails.java  
+* SortRecipes.java  
+
+comp3350.rose.Stub  
+* StubDB.java  
+* StubSLDB.java  
+
+comp3350.rose (for testing)  
+* ROSEUnitTest.java
+
+
+In the ‘res’ folder:  
+layout(top level)  
+* activity_details.xml  
+* activity_edit.xml  
+* activity_init.xml  
+* activity_shopping_list.xml  
+* activity_sort_recipes.xml  
+* content_details.xml
 
