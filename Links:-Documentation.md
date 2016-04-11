@@ -1,6 +1,6 @@
 Log Files:   
 Group Meetings - https://github.com/UofMBryce/R.O.S.E/blob/master/Documents/Log.txt   
-Development - https://github.com/UofMBryce/R.O.S.E/blob/master/Documents/Development_Log.txt   
+Development Tasks - https://github.com/UofMBryce/R.O.S.E/blob/master/Documents/Development_Log.txt   
    
 Planning Documents (Iteration 2/3):   
 https://github.com/UofMBryce/R.O.S.E/blob/master/Documents/Iter2_Planning_Document.txt   
